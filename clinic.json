@@ -1,0 +1,216 @@
+{
+ "slug": "karwa-dental-dombivli",
+ "name": "Dr. Karwa's Dental Care",
+ "short_name": "Karwa Dental",
+ "brand_mark": "K",
+ "tagline": "Dental Care · Dombivli East",
+ "city": "Dombivli",
+ "area": "Dombivli East, Tilak Road",
+ "state": "Maharashtra",
+ "pincode": "421201",
+ "address": "Shop No. 1, Shubh Ashirwad CHS Ltd, Tilak Road, Near Karwa Hospital & Heart Care Centre, Dombivli East, Thane, Maharashtra 421201",
+ "landmark": "Near Karwa Hospital & Heart Care Centre, Tilak Road.",
+ "phone_display": "098202 97549",
+ "phone_tel": "+919820297549",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 272,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dr+Karwa+Dental+Care+Dombivli+East",
+ "maps_embed": null,
+ "site_url": "https://karwa-dental-dombivli.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "9:30 AM – 1:00 PM, 5:30 – 9:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed — confirm on call"
+  }
+ ],
+ "hours_summary": "Mon–Sat 9:30 AM–1 PM & 5:30–9 PM",
+ "open_hours": {
+  "1": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ],
+  "2": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ],
+  "3": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ],
+  "4": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ],
+  "5": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ],
+  "6": [
+   [
+    9.5,
+    13
+   ],
+   [
+    17.5,
+    21
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Arvindkumar Karwa",
+  "role": "Dental Surgeon",
+  "qualifications": "BDS, Dr. D. Y. Patil Dental College, Pune (2006)",
+  "bio": [
+   "Dr. Arvindkumar Karwa completed his BDS from Dr. D. Y. Patil Dental College, Pune in 2006 and has practised at Dr. Karwa's Dental Care on Tilak Road, Dombivli East since then. He is a member of the Indian Dental Association.",
+   "His listed services span scaling and polishing, crowns and bridges, dentures, teeth whitening, impacted tooth extraction, gum treatment, braces, dental implants and fillings — with patients describing him as humble, knowledgeable and well equipped with modern instrumentation."
+  ],
+  "focus": [
+   "Crowns & Bridges",
+   "Dental Implants",
+   "Teeth Whitening",
+   "Gum Treatment"
+  ]
+ },
+ "languages": [
+  "Hindi"
+ ],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "braces-aligners",
+  "crowns-bridges",
+  "cleaning-whitening",
+  "dentures",
+  "oral-surgery"
+ ],
+ "facilities": [],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#6b7c1e",
+  "accent_d": "#546216",
+  "accent_soft": "#eff2dd",
+  "ink": "#1d2408",
+  "ink_2": "#2c3610",
+  "glow": "rgba(107,124,30,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-02.jpg",
+  "doctor": "4269370.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-02.jpg",
+   "3881353.jpg",
+   "4269370.jpg",
+   "3845189.jpg",
+   "3884093.jpg",
+   "6809634.jpg",
+   "6812453.jpg",
+   "7788364.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Humble, honest dentistry",
+   "on *Tilak Road, Dombivli East*"
+  ],
+  "hero_sub": "Dr. Arvindkumar Karwa has cared for Dombivli smiles since 2006 — modern instrumentation, clear explanations in Hindi, and treatment plans built around what your teeth actually need.",
+  "why_intro": "Why Dombivli East families keep coming back to Tilak Road.",
+  "why_points": [
+   [
+    "Practising since 2006",
+    "Dr. Karwa completed his BDS in 2006 and has served Dombivli East from Tilak Road ever since."
+   ],
+   [
+    "Hindi mein samjhaya jata hai",
+    "Treatment options and steps are explained in Hindi, so you can decide with full clarity."
+   ],
+   [
+    "Modern instrumentation",
+    "Patients note the clinic is equipped with the latest instruments for precise, comfortable care."
+   ],
+   [
+    "Complete family dentistry",
+    "Cleaning, crowns, dentures, whitening, braces, implants and extractions in one clinic."
+   ]
+  ],
+  "about_intro": "Dr. Karwa's Dental Care, Shubh Ashirwad CHS, Tilak Road.",
+  "about_paras": [
+   "Dr. Karwa's Dental Care is located at Shop No. 1, Shubh Ashirwad CHS Ltd on Tilak Road, near Karwa Hospital & Heart Care Centre in Dombivli East — an easy-to-reach spot for families across Dombivli.",
+   "Led by Dr. Arvindkumar Karwa (BDS, Dr. D. Y. Patil Dental College, Pune, 2006; member, Indian Dental Association), the clinic offers root canal treatment, crowns and bridges, dentures, teeth whitening, braces including clear aligner options, dental implants, gum treatment and extractions."
+  ],
+  "doctor_intro": "Patients describe Dr. Arvind Karwa as very humble and truly noble — knowledgeable, professional, and equipped with the latest instruments.",
+  "journey_intro": "Here is what to expect when you visit Dr. Karwa's Dental Care.",
+  "reviews_intro": "Patient experiences shared on public listings for Dr. Karwa's Dental Care.",
+  "location_note": "We are at Shubh Ashirwad CHS, Tilak Road, near Karwa Hospital & Heart Care Centre, Dombivli East.",
+  "footer_about": "Dr. Karwa's Dental Care — trusted family dentistry on Tilak Road, Dombivli East since 2006.",
+  "cta_title": "Your smile deserves a clear plan",
+  "cta_sub": "Call to book a consultation — morning and evening sessions, Monday to Saturday.",
+  "seo_title": "Dr. Karwa's Dental Care, Dombivli East | Dr. Arvindkumar Karwa BDS",
+  "seo_desc": "Dr. Karwa's Dental Care, Tilak Road, Dombivli East. Dr. Arvindkumar Karwa BDS since 2006. Implants, crowns, root canal, whitening, braces. Hindi mein consultation. Call 098202 97549."
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "Where is Dr. Karwa's Dental Care?",
+   "Shop No. 1, Shubh Ashirwad CHS Ltd, Tilak Road, near Karwa Hospital & Heart Care Centre, Dombivli East, Thane 421201."
+  ],
+  [
+   "What are the clinic hours?",
+   "Monday to Saturday, 9:30 AM – 1:00 PM and 5:30 – 9:00 PM. Please call to confirm Sunday availability."
+  ],
+  [
+   "Who is the doctor?",
+   "Dr. Arvindkumar Karwa, BDS from Dr. D. Y. Patil Dental College, Pune (2006), member of the Indian Dental Association, practising in Dombivli East since 2006."
+  ],
+  [
+   "Kya Hindi mein baat ho sakti hai?",
+   "Haan — Hindi consultation verified hai. Aap apni takleef aur treatment options Hindi mein aaram se samajh sakte hain."
+  ],
+  [
+   "What treatments are offered?",
+   "Listed services include root canal treatment, crowns and bridges, dentures, teeth whitening, braces including invisible/clear options, dental implants, gum treatment, scaling and extractions."
+  ],
+  [
+   "What is the consultation fee?",
+   "Please confirm the current consultation fee on call before your visit."
+  ]
+ ]
+}
